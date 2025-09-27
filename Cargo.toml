@@ -1,0 +1,18 @@
+[package]
+name = "sys-wrapper"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+libc = "0.2.176"
+
+
+# This section defines the `tracer` binary.
+[[bin]]
+name = "tracer"
+path = "src/bin/tracer.rs"
+
+# This section defines the `target` binary.
+[[bin]]
+name = "target"
+path = "src/bin/target.rs"
